@@ -1,0 +1,27 @@
+# 1. Clone the project
+git clone <your-repo>
+cd ai-chatbot
+
+# 2. Setup environment
+cp backend/.env.example backend/.env
+# Edit backend/.env with your OPENAI_API_KEY
+
+# 3. Start with Docker
+docker-compose up -d
+
+# 4. Access the app
+# Frontend: http://localhost:3000
+# Backend: http://localhost:3001
+# API Docs: http://localhost:3001/docs
+
+# --- Development Mode ---
+
+# Backend
+cd backend
+npm install
+npm run dev
+
+# Frontend (new terminal)
+cd frontend
+npm install
+npm run dev
